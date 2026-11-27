@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm raviyogitan</h1>
+<h1 align="center">Hi 👋, I'm Jassi Corri</h1>
 <h3 align="center">🚀 Full Stack Developer | Building end-to-end web applications</h3>
 
 <p align="center">
